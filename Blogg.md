@@ -1,1 +1,0 @@
-# Välkommen till GICU-3 bloggen!
